@@ -38,7 +38,7 @@ export default async function FooterInfoRoute({ params }: { params: { slug: stri
   if (!slug) notFound();
 
   const t = await getTranslations(`footerPages.${slug}`);
-  const sections = [1, 2, 3].map((number) => ({
+  const sections = [1, 2, 3, 4, 5].map((number) => ({
     heading: t(`section${number}Heading`),
     body: t(`section${number}Body`),
   }));
